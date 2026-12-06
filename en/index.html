@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="ekstra-legal-revision" content="2026-12-interstitial">
+<meta name="description" content="Privacy Policy for the EKSTRA app (Android and iOS): data stored on your device, backups, crash reports, subscriptions, ads and your rights.">
+<title>Privacy Policy | EKSTRA</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" hreflang="tr" href="https://uzeyircan.github.io/ekstra-privacy/">
+<link rel="alternate" hreflang="en" href="https://uzeyircan.github.io/ekstra-privacy/en/">
+<link rel="alternate" hreflang="x-default" href="https://uzeyircan.github.io/ekstra-privacy/en/">
+</head>
+<body>
+<header><div class="inner">
+<a class="brand" href="./"><span class="mark" aria-hidden="true">E</span><div><strong>EKSTRA</strong><small>Privacy and data protection</small></div></a>
+<nav aria-label="Documents and language">
+<a href="./" aria-current="page">Privacy</a>
+<a href="terms/">Terms of Use</a>
+<a class="lang" href="../" hreflang="tr" lang="tr">Türkçe</a>
+</nav>
+</div></header>
+<main><article class="paper">
+
+<h1>EKSTRA Privacy Policy</h1>
+<p class="meta">Effective date: 6 December 2026<br>Applies to: EKSTRA for Android and iOS, version 1.0 and later</p>
+<p>This policy explains what data the EKSTRA app ("the app") handles, where it is kept, who receives it and what choices you have. The app is developed and published by Üzeyircan Adalı, an individual developer publishing as <strong>Adal Studio</strong> ("we", "us").</p>
+
+<h2>1. Summary</h2>
+<ul>
+<li>Your overtime, shift, salary and goal records are stored <strong>only on your device, encrypted</strong>. We do not run a server that receives them. EKSTRA 1.0 has no account, sign-in or cloud sync.</li>
+<li>We use service providers that receive limited technical data: <strong>Sentry</strong> (crash and error reports), <strong>RevenueCat</strong> with the <strong>App Store / Google Play</strong> (subscriptions) and <strong>Google AdMob</strong> (full-screen interstitial ads on the free plan after the first 72 hours, on Android and iOS). You do not need an account to use the app.</li>
+<li>Your overtime and salary records are not used for advertising and are not sent to Google, RevenueCat or Sentry on purpose.</li>
+<li>You can delete the app's local data with <strong>Settings › Data deletion › Reset all local data</strong> (see section 9).</li>
+</ul>
+
+<h2>2. Who is responsible</h2>
+<p>Üzeyircan Adalı (Adal Studio), <a href="mailto:adalstudioo@gmail.com">adalstudioo@gmail.com</a></p>
+<p>We have no access to data that stays on your device (section 3); you control it. For data sent to the service providers in sections 5–7, we are responsible for choosing to send it, and each provider also processes it under its own terms.</p>
+
+<h2>3. Data stored on your device</h2>
+<p>The app stores the following on your device:</p>
+<ul>
+<li>Overtime records (date, start/end or duration, multiplier, notes), shifts and shift templates, day statuses (leave, sick day, etc.)</li>
+<li>Hourly rate, salary and payroll settings, payroll checks, workplaces and goals</li>
+<li>An active live work session, if you started one</li>
+<li>Reminder, language and theme choices and other settings</li>
+<li>Local restore snapshots of your overtime records, so a mistaken change can be undone</li>
+<li>A local copy of your Pro status, used when the subscription cannot be checked online</li>
+<li>Ad frequency counters (new records since the last ad, the time of the last ad and the number of ads shown that day), used only to apply the ad limits and not sent anywhere</li>
+<li>The time the app was first used on this device, used only to work out the 72-hour ad-free introduction (section 7). It is not sent anywhere.</li>
+</ul>
+<p><strong>Encryption.</strong> This data is stored encrypted. The encryption key is kept separately in the platform's secure storage: storage protected by the Android Keystore on Android, and the Keychain on iOS. On iOS the key is stored with Apple's "this device only" protection: it can be used once the device has been unlocked after starting up, it is not synced to iCloud Keychain and, under Apple's rules for this setting, it does not move to another device, including through a backup restore.</p>
+<p><strong>Home screen widget.</strong> If you add the EKSTRA widget, a short summary (this period's estimated earnings and hours, today's hours, period name) is stored separately and <strong>unencrypted</strong> so the widget can read it, and is shown on your home screen. It does not leave the device.</p>
+<p><strong>Reminders.</strong> Reminders are scheduled locally by the operating system. No server is used.</p>
+<p><strong>Device backups.</strong></p>
+<ul>
+<li><strong>Android:</strong> The app's data is deliberately excluded from Google cloud backup and from device-to-device transfer, because the encryption key cannot leave the device. To move to a new phone, use the JSON backup (section 4).</li>
+<li><strong>iOS:</strong> The app marks the folders holding its encrypted data and the widget summary to be excluded from iCloud Backup and computer backups, and the encryption key stays on this device (see <em>Encryption</em> above). Restoring an iPhone backup or moving to a new iPhone is therefore not designed to bring EKSTRA's data with it, and you should not rely on it for that; use the JSON backup (section 4). The Keychain entry holding the key may remain on the device after the app is deleted, as is normal on iOS; the encrypted data files are removed with the app.</li>
+</ul>
+<p><strong>If the key is missing (iOS).</strong> If the encryption key cannot be found while encrypted data exists, the app deletes nothing and does not create a new key. Only after you confirm, <em>Start fresh</em> moves the unreadable files aside on the device (still encrypted) so the app starts empty and you can import a JSON backup. The local data reset deletes these set-aside files (section 9).</p>
+
+<h2>4. Backups, exports and imports</h2>
+<ul>
+<li>There is no automatic or cloud backup of your records. A <strong>JSON backup</strong> that you export yourself is the way to keep a copy or move your data to another device.</li>
+<li><strong>JSON backups and PDF, Excel and CSV reports</strong> are created only when you ask. They are handed to the system share sheet and go wherever you choose (e.g. Files, Google Drive, e-mail). From then on, that destination's own terms apply. <strong>Backup files are not encrypted</strong> and contain your salary and overtime information; keep them somewhere safe.</li>
+<li><strong>Copy to clipboard</strong> places the backup text on the system clipboard, where other apps may be able to read it.</li>
+<li><strong>Import</strong> reads the JSON file or text you choose on your device only; it is not sent anywhere. When you pick a file, the system may give the app a temporary copy; the app deletes that copy right after reading it, and the local data reset removes any copy left behind (section 9).</li>
+<li>Copies the share sheet needs are written to the app's own temporary folder; the operating system may clear them, and the local data reset deletes them (section 9).</li>
+</ul>
+
+<h2>5. Crash and error reports — Sentry</h2>
+<p>We use Sentry (Functional Software, Inc.) to find and fix crashes and errors. The following may be sent to Sentry:</p>
+<ul>
+<li><strong>Error and crash reports:</strong> error type, message and stack trace; native crashes, "app not responding" (ANR) on Android and app hangs on iOS</li>
+<li><strong>Technical events before an error:</strong> e.g. the app moving to the foreground or background, system events such as network connectivity, battery and memory state, and app log lines</li>
+<li><strong>Session information:</strong> when each session starts and ends, and whether it ended in a crash</li>
+<li><strong>Performance measurements:</strong> app start-up time and screen rendering performance, for about 20% of measured operations</li>
+<li>device model and manufacturer, operating system version, screen, memory and storage details, language and time zone; app version and environment</li>
+<li>a random identifier Sentry creates for this installation</li>
+<li>the IP address that is inherently part of the network connection</li>
+</ul>
+<p>The app has Sentry's "send default personal data" option switched off and does not attach screenshots. We do not send your name, e-mail address or your overtime and salary records to Sentry. In rare cases an error message could contain a value the app was processing at that moment.</p>
+<p><strong>Data reduction before sending.</strong> The app removes or shortens some details before a report leaves the device:</p>
+<ul>
+<li>the message of a data-format (parsing) error, which could quote the text being read, is replaced with <code>[redacted]</code>; the error type and stack trace are kept;</li>
+<li>web addresses in technical events and messages are cut down to scheme, host and path: query strings and fragments are removed, and path segments that look like identifiers (for example IDs, numbers, encoded or mixed-case text) are replaced with <code>[id]</code>;</li>
+<li>on iOS, Sentry's native SDK does not record network requests or failed network requests.</li>
+</ul>
+<p>In our Sentry project, storing IP addresses is switched off and Sentry's server-side data scrubbing is enabled. These measures reduce, but cannot fully rule out, personal data in a report.</p>
+<p>Sentry stores this data on servers in the <strong>United States</strong>. Retention: <strong>30 days</strong> (the retention period of our Sentry plan). Sentry privacy policy: <a href="https://sentry.io/privacy/">sentry.io/privacy</a></p>
+
+<h2>6. Subscriptions — App Store, Google Play and RevenueCat</h2>
+<p>EKSTRA Pro is a monthly, automatically renewing subscription. Pro only removes ads; every feature is available on the free plan.</p>
+<ul>
+<li><strong>Payment is handled by Apple (App Store) or Google (Google Play).</strong> We never see your card or payment details.</li>
+<li>We use RevenueCat, Inc. to verify purchases, determine Pro status and <strong>restore purchases</strong>. RevenueCat receives: a randomly generated anonymous app user ID, the store receipt or purchase token and transaction details, product, price, currency and storefront country, purchase dates, device and operating system information, app version, and the IP address that is part of the connection. The app does not send your name or e-mail to RevenueCat.</li>
+<li>"Restore purchases" re-activates a subscription bought with the same Apple Account or Google account. Use it after changing phones or reinstalling the app; the app does not start a restore on its own.</li>
+<li><strong>Your subscription is tied to the store account you bought it with.</strong> A subscription from the App Store works only with the same Apple Account, one from Google Play only with the same Google account; it does not transfer between iOS and Android.</li>
+<li>A local copy of your Pro status is kept on the device so that ads stay off when the subscription cannot be checked online (section 3). It is checked again with RevenueCat when possible. If the subscription status has never been verified on this device (for example, RevenueCat cannot be reached after a new install), no ads are shown either; this does not unlock any paid Pro feature.</li>
+</ul>
+<p>RevenueCat may process data in the United States. More: <a href="https://www.revenuecat.com/privacy/">RevenueCat</a> · <a href="https://www.apple.com/legal/privacy/">Apple</a> · <a href="https://policies.google.com/privacy">Google</a></p>
+
+<h2>7. Advertising — Google AdMob</h2>
+<p>On Android and iOS, the free plan can show ads using Google AdMob. The rules below apply to both platforms unless stated otherwise.</p>
+<p><strong>When ads appear:</strong></p>
+<ul>
+<li>No ads during the <strong>first 72 hours</strong> after first use on the device. Restarting or updating the app, a subscription change, or the in-app local data reset do not restart this period.</li>
+<li>After that, the free plan may show <strong>full-screen interstitial ads</strong> at natural transitions: when you save a new overtime record from the form, or end and save a live session. Your record is always saved before the ad; closing the ad returns you to the app.</li>
+<li><strong>Limits:</strong> at most one ad per 3 new records, at least 15 minutes between two ads, and at most 2 ads per day. Quick add and editing an existing record never show an ad. Ads are only shown while the app is in the foreground.</li>
+<li>There are no banner, rewarded or app-open ads.</li>
+<li>No ads while Pro is active, and none while Pro status cannot be determined or verified.</li>
+</ul>
+<p><strong>Data Google may receive — Android:</strong> when an ad is requested or consent is checked, the Google Mobile Ads SDK and Google's User Messaging Platform may send Google: the device's advertising ID and app set ID; IP address and an approximate location derived from it (the app does not ask for location permission); device model, OS version, language, screen and network information; ad interactions (impressions, clicks) and app launch information; your consent choices. Google uses this to serve and measure ads, analyse performance and prevent fraud, under its own policies and retention periods, and may process it outside your country, including in the United States.</p>
+<p><strong>Data Google may receive — iOS:</strong> EKSTRA never shows Apple's App Tracking Transparency (ATT) prompt. Without that permission, iOS does not make the device's advertising identifier (<strong>IDFA</strong>) available to the app or to Google's SDK. Every iOS ad request asks Google for <strong>non-personalized ads</strong>. According to Google, non-personalized ads are not based on your past behaviour but on context and approximate (for example city-level) location, and they still use device identifiers for frequency capping and aggregated ad reporting. On iOS these are identifiers <strong>other than the IDFA</strong>, such as identifiers limited to this app or to apps from the same developer. When an ad is requested or consent is checked, the Google Mobile Ads SDK and Google's User Messaging Platform may send Google: such app- or developer-scoped identifiers; the IP address and an approximate location derived from it (the app does not ask for location permission); device model, OS version, language, screen and network information; ad interactions (impressions, clicks) and performance data; and your consent choices. App installs that follow an ad may be measured through Apple's SKAdNetwork. Google uses, retains and transfers this data as described for Android above.</p>
+<p>Not asking for tracking permission and requesting non-personalized ads limit how ads are chosen. They do not mean that Google receives no data, and we do not claim that they rule out every form of tracking.</p>
+<p><strong>Consent and choices:</strong></p>
+<ul>
+<li>Where the law requires consent (e.g. the European Economic Area, the United Kingdom and Switzerland), Google's consent message is shown before ads are requested. If you do not consent, only limited or non-personalised ads, or no ads, may be shown. You can change your choice in <strong>Settings › Other › Privacy options</strong> (shown only where required).</li>
+<li>On Android, you can reset or delete your advertising ID in Android settings. On iOS, the app does not use the IDFA. On both, you can manage Google ad settings at <a href="https://myadcenter.google.com">myadcenter.google.com</a>.</li>
+</ul>
+<p>More: <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from partner apps</a> · <a href="https://policies.google.com/technologies/ads">Google and advertising</a> · <a href="https://support.google.com/admob/answer/7676680">Non-personalized ads</a> · Google Mobile Ads SDK data disclosure: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Android</a>, <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">iOS</a></p>
+
+<h2>8. Permissions</h2>
+<ul>
+<li><strong>Notifications</strong> (optional): to show reminders you turn on. Asked only when you enable reminders; can be turned off in system settings.</li>
+<li><strong>Run at start-up</strong> (Android): to re-create scheduled reminders after the phone restarts.</li>
+<li><strong>Internet / network state:</strong> for purchase verification, error reports and ads.</li>
+<li><strong>Billing</strong> (Google Play / App Store): for the Pro subscription.</li>
+<li><strong>Advertising ID</strong> (Android, <code>AD_ID</code>): for ads on the free plan.</li>
+<li><strong>iOS:</strong> the app does not request App Tracking Transparency (tracking) permission.</li>
+</ul>
+<p>The app does not request access to location, contacts, camera, microphone, photos or shared storage.</p>
+
+<h2>9. Deleting data — "Reset all local data"</h2>
+<p><strong>Settings › Data deletion › Reset all local data</strong> removes from this device: overtime records and their local restore snapshots, day statuses, shifts and templates, workplaces, goals, payroll checks, the live session, settings, reminders (scheduled and shown notifications are cancelled), language and theme choices (they return to the device defaults), the home screen widget's figures, export and import copies left in the app's temporary folders, and (on iOS) unreadable data previously set aside with <em>Start fresh</em> (section 3). The app then restarts at the first-time setup.</p>
+<p>You must tick a confirmation box first, and you can export a backup before resetting. If any step fails, the app tells you and lets you try again; it does not report the reset as finished.</p>
+<p><strong>Deliberately kept on the device:</strong></p>
+<ul>
+<li>the time the app was first used (so the 72-hour ad-free introduction cannot be restarted by a reset);</li>
+<li>the local copy of your Pro status, so ads stay off if the subscription cannot be checked online;</li>
+<li>the ad frequency counters (so a reset cannot lead to extra ads);</li>
+<li>the encryption key that protects the app's storage.</li>
+</ul>
+<p>None of these is sent anywhere.</p>
+<p><strong>Not affected by this action:</strong></p>
+<ul>
+<li>purchase and subscription records held by Apple, Google and RevenueCat (your subscription continues; use <em>Restore purchases</em> if needed, and cancel through the store if you wish);</li>
+<li>your advertising consent choice stored by Google's consent tool, and data Google has already received;</li>
+<li>error reports already sent to Sentry;</li>
+<li>files you previously exported to Files, Drive, e-mail or elsewhere.</li>
+</ul>
+<p><strong>Deleting everything on the device:</strong> uninstalling the app, or clearing the app's storage in Android settings, removes its local data, including the first-use time. On iOS, the Keychain entry holding the encryption key may remain after the app is deleted (section 3).</p>
+
+<h2>10. Retention</h2>
+<ul>
+<li><strong>On your device:</strong> until you delete it (section 9) or remove the app.</li>
+<li><strong>Sentry:</strong> 30 days, then deleted automatically.</li>
+<li><strong>RevenueCat, Apple, Google Play:</strong> purchase records are kept as long as needed to provide and restore the subscription and to meet legal (e.g. tax and accounting) obligations, under each provider's policy.</li>
+<li><strong>Google AdMob:</strong> under Google's <a href="https://policies.google.com/technologies/retention">retention policy</a>.</li>
+</ul>
+
+<h2>11. Purposes and legal bases</h2>
+<div class="table-wrap"><table>
+<tr><th>Purpose</th><th>Data</th><th>Legal basis (GDPR / KVKK)</th></tr>
+<tr><td>Providing and restoring the subscription</td><td>Section 6</td><td>Performance of a contract — GDPR Art. 6(1)(b); KVKK Art. 5(2)(c)</td></tr>
+<tr><td>Crash and error diagnosis</td><td>Section 5</td><td>Legitimate interest in a working, secure app — GDPR Art. 6(1)(f); KVKK Art. 5(2)(f)</td></tr>
+<tr><td>Advertising on the free plan (Android and iOS)</td><td>Section 7</td><td>Consent where required (GDPR Art. 6(1)(a)); elsewhere, including Türkiye, legitimate interest in funding the free plan through advertising — KVKK Art. 5(2)(f); GDPR Art. 6(1)(f)</td></tr>
+<tr><td>Tax and accounting records for purchases</td><td>Section 6</td><td>Legal obligation, where applicable</td></tr>
+</table></div>
+
+<h2>12. International transfers</h2>
+<p>Sentry, RevenueCat and Google may process data outside Türkiye and outside the European Economic Area, including in the United States. According to their data processing agreements, Sentry relies on the EU-U.S. Data Privacy Framework, with the EU Standard Contractual Clauses as a fallback, and RevenueCat relies on the EU Standard Contractual Clauses. Google processes AdMob data under its own terms as an independent controller. For Türkiye, the Turkish Personal Data Protection Board has not issued an adequacy decision for these countries. On 6 December 2026 we asked Sentry and RevenueCat to sign the standard contract published by the Board under KVKK Art. 9; this has not been completed yet. No such contract has been signed with Google. We will update this section when this changes.</p>
+
+<h2>13. Your rights</h2>
+<p>Depending on where you live, you may have the right to: be informed about processing; access your data; correct it; delete it; restrict or object to processing; data portability; withdraw consent at any time (without affecting earlier processing); and complain to a supervisory authority (in Türkiye, the Personal Data Protection Authority; in the EU/EEA, your local data protection authority).</p>
+<p><strong>Users in Türkiye (KVKK Article 11):</strong> you may ask whether your personal data is processed, request information, learn the purpose and whether it is used accordingly, learn the third parties it is transferred to in Türkiye or abroad, request correction or deletion, request that third parties be notified, object to results arising exclusively from automated analysis, and claim compensation for damage arising from unlawful processing.</p>
+<p>Send requests to <a href="mailto:adalstudioo@gmail.com">adalstudioo@gmail.com</a>; we will respond within 30 days.</p>
+<p>Because the app has no accounts, we usually cannot link data held by Sentry, RevenueCat or Google to you. To help, we may ask for e.g. a store order number. You can view, export and delete your on-device data yourself in the app.</p>
+<p>The app does not make decisions about you based solely on automated processing that have legal or similarly significant effects.</p>
+
+<h2>14. Security</h2>
+<p>Data on the device is encrypted; communication with Sentry, RevenueCat, the app stores and Google uses HTTPS. No method is perfectly secure, but we take reasonable measures to protect your data.</p>
+
+<h2>15. Children</h2>
+<p>EKSTRA is intended for working adults and is not directed at children; it is not designed for anyone under 18. We do not knowingly collect data from children.</p>
+
+<h2>16. Changes</h2>
+<p>We may update this policy. Material changes will be announced in the app or on the store listing. The current version is always at <a href="https://uzeyircan.github.io/ekstra-privacy/en/">uzeyircan.github.io/ekstra-privacy/en</a>.</p>
+
+<h2>17. Contact</h2>
+<p>Adal Studio · <a href="mailto:adalstudioo@gmail.com">adalstudioo@gmail.com</a></p>
+</article></main>
+<footer>© Adal Studio · EKSTRA · <a href="terms/">Terms of Use</a> · <a href="../" hreflang="tr" lang="tr">Türkçe</a></footer>
+</body></html>
