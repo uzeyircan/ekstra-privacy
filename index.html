@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<meta name="ekstra-legal-revision" content="2026-12-interstitial">
+<meta name="ekstra-legal-revision" content="2026-12-ads-24h">
 <meta name="description" content="EKSTRA uygulamasının (Android ve iOS) gizlilik politikası: cihazda saklanan veriler, yedekler, hata raporları, abonelikler, reklamlar ve hakların.">
 <title>Gizlilik Politikası | EKSTRA</title>
 <link rel="stylesheet" href="assets/style.css">
@@ -24,13 +24,13 @@
 <main><article class="paper">
 
 <h1>EKSTRA Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 7 Aralık 2026<br>Kapsam: Android ve iOS için EKSTRA, 1.0 ve sonraki sürümler</p>
+<p class="meta">Yürürlük tarihi: 18 Aralık 2026 (reklam kuralları EKSTRA 1.0.2 ile güncellendi)<br>Kapsam: Android ve iOS için EKSTRA, 1.0 ve sonraki sürümler</p>
 <p>Bu politika, EKSTRA uygulamasının ("Uygulama") hangi verileri işlediğini, nerede sakladığını, kimlere ilettiğini ve hangi seçeneklere sahip olduğunu açıklar. Uygulama, <strong>Adal Studio</strong> adıyla yayın yapan bireysel geliştirici Üzeyircan Adalı ("biz") tarafından geliştirilir ve yayınlanır. Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamındaki aydınlatma bilgilerini de içerir.</p>
 
 <h2>1. Kısaca</h2>
 <ul>
 <li>Mesai, vardiya, maaş ve hedef kayıtların <strong>yalnızca cihazında, şifreli</strong> olarak saklanır. Bu kayıtları alan bir sunucumuz yoktur. EKSTRA 1.0'da hesap, giriş veya bulut senkronizasyonu yoktur.</li>
-<li>Uygulamanın çalışması için sınırlı teknik veri alan hizmet sağlayıcılar kullanırız: <strong>Sentry</strong> (çökme ve hata raporları), <strong>RevenueCat</strong> ile <strong>App Store / Google Play</strong> (abonelik) ve <strong>Google AdMob</strong> (ücretsiz planda, ilk 72 saatten sonra tam ekran geçiş reklamları; Android ve iOS). Uygulamayı kullanmak için hesap açman gerekmez.</li>
+<li>Uygulamanın çalışması için sınırlı teknik veri alan hizmet sağlayıcılar kullanırız: <strong>Sentry</strong> (çökme ve hata raporları), <strong>RevenueCat</strong> ile <strong>App Store / Google Play</strong> (abonelik) ve <strong>Google AdMob</strong> (ücretsiz planda, ilk 24 saatten sonra (1.0.1 ve öncesinde 72 saat) tam ekran geçiş reklamları; Android ve iOS). Uygulamayı kullanmak için hesap açman gerekmez.</li>
 <li>Mesai ve maaş kayıtların reklam için kullanılmaz; Google'a, RevenueCat'e veya Sentry'ye bilerek gönderilmez.</li>
 <li>Uygulamanın yerel verilerini <strong>Ayarlar › Veri silme › Tüm yerel verileri sıfırla</strong> ile silebilirsin (bkz. Bölüm 9).</li>
 </ul>
@@ -49,7 +49,7 @@
 <li>Yanlışlıkla yapılan bir değişikliği geri alabilmen için mesai kayıtlarının yerel geri yükleme anlık görüntüleri</li>
 <li>Abonelik çevrimiçi doğrulanamadığında kullanılan Pro durumunun yerel kopyası</li>
 <li>Reklam sıklığı sayaçları (son reklamdan bu yana eklenen yeni kayıt sayısı, son reklamın zamanı ve o gün gösterilen reklam sayısı); yalnızca reklam sınırlarını uygulamak için kullanılır ve hiçbir yere gönderilmez.</li>
-<li>Uygulamanın bu cihazda ilk kullanıldığı zaman; yalnızca 72 saatlik reklamsız başlangıç süresini hesaplamak için kullanılır (Bölüm 7) ve hiçbir yere gönderilmez.</li>
+<li>Uygulamanın bu cihazda ilk kullanıldığı zaman; yalnızca reklamsız başlangıç süresini (1.0.2 ve sonrasında 24 saat, 1.0.1 ve öncesinde 72 saat) hesaplamak için kullanılır (Bölüm 7) ve hiçbir yere gönderilmez.</li>
 </ul>
 <p><strong>Şifreleme.</strong> Bu veriler şifreli tutulur. Şifreleme anahtarı verilerden ayrı olarak platformun güvenli deposunda saklanır: Android'de Android Keystore ile korunan depolamada, iOS'ta Anahtar Zinciri'nde (Keychain). iOS'ta anahtar Apple'ın "yalnızca bu cihaz" korumasıyla saklanır: cihaz açıldıktan sonra kilidi bir kez açıldığında kullanılabilir, iCloud Anahtar Zinciri ile eşitlenmez ve Apple'ın bu ayara ilişkin kurallarına göre yedekten geri yükleme dahil başka bir cihaza taşınmaz.</p>
 <p><strong>Ana ekran widget'ı.</strong> EKSTRA widget'ını eklersen kısa bir özet (bu dönemin tahmini kazancı ve saatleri, bugünkü saatler, dönem adı) widget'ın okuyabilmesi için ayrıca ve <strong>şifrelenmeden</strong> saklanır ve ana ekranında görünür. Cihaz dışına gönderilmez.</p>
@@ -106,9 +106,10 @@
 <p>Android ve iOS'ta ücretsiz planda Google AdMob ile reklam gösterilebilir. Aksi belirtilmedikçe aşağıdaki kurallar iki platform için de geçerlidir.</p>
 <p><strong>Ne zaman reklam görürsün:</strong></p>
 <ul>
-<li>Cihazda ilk kullanımdan sonraki <strong>ilk 72 saat</strong> reklam gösterilmez. Uygulamayı yeniden başlatmak veya güncellemek, abonelik değişikliği ya da uygulama içi yerel veri sıfırlama bu süreyi yeniden başlatmaz.</li>
-<li>Sonrasında ücretsiz planda, uygulamanın doğal geçiş anlarında <strong>tam ekran geçiş (interstitial) reklamları</strong> gösterilebilir: formdan yeni bir mesai kaydı kaydettiğinde veya canlı mesaiyi bitirip kaydettiğinde. Kaydın her zaman reklamdan önce kaydedilir; reklamı kapatarak uygulamaya dönersin.</li>
-<li><strong>Sınırlar:</strong> en fazla her 3 yeni kayıtta bir reklam, iki reklam arasında en az 15 dakika ve günde en fazla 2 reklam. Hızlı ekleme ve mevcut bir kaydı düzenleme hiçbir zaman reklam göstermez. Reklam yalnızca uygulama ön plandayken gösterilir.</li>
+<li>Cihazda ilk kullanımdan sonraki <strong>ilk 24 saat</strong> reklam gösterilmez (1.0.1 ve önceki sürümlerde bu süre 72 saattir). Uygulamayı yeniden başlatmak veya güncellemek, abonelik değişikliği ya da uygulama içi yerel veri sıfırlama bu süreyi yeniden başlatmaz.</li>
+<li>Sonrasında ücretsiz planda, uygulamanın doğal geçiş anlarında <strong>tam ekran geçiş (interstitial) reklamları</strong> gösterilebilir: yeni bir mesai kaydı kaydettiğinde (formdan, hızlı ekleme ile ya da canlı mesaiyi bitirip kaydettiğinde). Kaydın her zaman reklamdan önce kaydedilir; reklam hazır değilse beklemezsin. Reklamı kapatarak uygulamaya dönersin.</li>
+<li><strong>Sınırlar (1.0.2 ve sonrası):</strong> iki reklam art arda gösterilmez; bir reklamdan hemen sonraki yeni kayıtta reklam gösterilmez. Bunun dışında süre veya günlük adet sınırı yoktur. Mevcut bir kaydı düzenlemek veya silmek ve bugünkü hızlı kayda süre eklemek reklam göstermez. Reklam yalnızca uygulama ön plandayken gösterilir.</li>
+<li><strong>1.0.1 ve önceki sürümler:</strong> en fazla her 3 yeni kayıtta bir reklam, iki reklam arasında en az 15 dakika ve günde en fazla 2 reklam; hızlı ekleme ve kayıt düzenleme reklam göstermez.</li>
 <li>Banner, ödüllü veya uygulama açılış reklamı yoktur.</li>
 <li>Pro etkinken ve Pro durumu belirlenemezken veya doğrulanamazken reklam gösterilmez.</li>
 </ul>
@@ -138,7 +139,7 @@
 <p>Önce bir onay kutusunu işaretlemen gerekir; sıfırlamadan önce yedek alabilirsin. Bir adım başarısız olursa uygulama bunu bildirir ve yeniden denemeni sağlar; sıfırlamayı tamamlanmış gibi göstermez.</p>
 <p><strong>Cihazda bilerek tutulanlar:</strong></p>
 <ul>
-<li>uygulamanın ilk kullanıldığı zaman (72 saatlik reklamsız başlangıç süresi sıfırlamayla yeniden başlatılamasın diye);</li>
+<li>uygulamanın ilk kullanıldığı zaman (reklamsız başlangıç süresi sıfırlamayla yeniden başlatılamasın diye);</li>
 <li>abonelik çevrimiçi doğrulanamadığında reklamların kapalı kalması için Pro durumunun yerel kopyası;</li>
 <li>reklam sıklığı sayaçları (sıfırlama ek reklam gösterilmesine yol açmasın diye);</li>
 <li>uygulamanın depolamasını koruyan şifreleme anahtarı.</li>
